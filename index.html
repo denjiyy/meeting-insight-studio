@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Meeting Insight Studio — turn conversations into decisions. AI-style meeting summaries, action items, and analytics. Frontend-only demo."
+    />
+    <title>Meeting Insight Studio</title>
+    <script>
+      // Apply persisted theme before first paint to avoid a flash of the wrong theme.
+      (function () {
+        try {
+          var s = JSON.parse(localStorage.getItem("mis:settings:v1") || "{}");
+          var theme = s.theme || "light";
+          var dark =
+            theme === "dark" ||
+            (theme === "system" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+          var accents = ["clay","terracotta","amber","sage","teal","plum","rose"];
+          var root = document.documentElement;
+          root.classList.toggle("dark", dark);
+          root.dataset.accent = accents.indexOf(s.accent) >= 0 ? s.accent : "clay";
+          if (s.density === "compact") root.dataset.density = "compact";
+          if (s.reducedMotion) root.dataset.reducedMotion = "true";
+        } catch (e) {
+          /* first visit — defaults apply */
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

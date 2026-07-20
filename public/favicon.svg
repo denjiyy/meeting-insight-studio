@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect x="4" y="4" width="56" height="56" rx="17" fill="#b0512f"/>
+  <!-- warm "insight spark" — a soft speech mark opening into rays -->
+  <g fill="none" stroke="#f7f3ec" stroke-width="4.4" stroke-linecap="round">
+    <path d="M22 40c-5 0-9-4-9-9s4-9 9-9 9 4 9 9c0 3-1.5 5.5-3.8 7.1L22 44z"/>
+    <line x1="41" y1="22" x2="41" y2="26"/>
+    <line x1="50" y1="26" x2="47.5" y2="29"/>
+    <line x1="41" y1="40" x2="41" y2="44"/>
+    <line x1="50" y1="40" x2="47.5" y2="37"/>
+    <line x1="53" y1="33" x2="49" y2="33"/>
+  </g>
+</svg>
